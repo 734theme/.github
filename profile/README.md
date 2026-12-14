@@ -1,17 +1,24 @@
 # 734
 
-a theme that is **designed** to be **as readable as possible** while staying **beautiful**.
+**readable first, beautiful always.**
 
-dark and light. every text color clears wcag aa against the surface it sits on.
+one color theme for the tools you write in 
 
 ![734 dark and 734light, split diagonally](images/hero.png)
 
-**pick your program**
+### ports
 
-| | |
-|---|---|
-| [**neovim**](https://github.com/734theme/734neovim) | `:colorscheme 734` or `734light` |
-| [**vscode**](https://github.com/734theme/734vscode) | search **734** in extensions |
-| [**obsidian**](https://github.com/734theme/734obsidian) | search **734** in community themes |
+| | themes | install |
+|---|---|---|
+| **[neovim](https://github.com/734theme/734neovim)** | `734` · `734light` | `"734theme/734neovim"` with lazy.nvim |
+| **[vscode](https://github.com/734theme/734vscode)** | `734` · `734light` | `code --install-extension 734theme.734` |
+| **[obsidian](https://github.com/734theme/734obsidian)** | `734`, dark & light | settings → appearance → themes → **734** |
 
-**license** · [mit](./LICENSE)
+### principles
+
+- **contrast is measured, not guessed.** every text color has been iterated on and is checked against every surface it appears on.
+- **one hue per role.** keywords, functions, types, strings and values never share a color. punctuation stays grey.
+- **amber means interactive.** the cursor, search matches and focus share one warm accent.
+- **one palette everywhere.** each port uses the same colors, so switching tools never changes how code reads.
+
+mit licensed · made by [Paulo Camacho](https://github.com/Paulo-Camacho)
