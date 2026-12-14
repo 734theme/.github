@@ -1,10 +1,11 @@
+
 # 734
+<p align="center"><img src="profile/images/icon.png" width="128" alt="734"></p>
 
-**readable first, beautiful always.**
+<p align="center">readable first, beautiful always.</p>
+<p align="center">one color theme for the tools you write in</p>
 
-one color theme for the tools you write in 
-
-![734 dark and 734light, split diagonally](images/hero.png)
+![734 dark and 734light, split diagonally](profile/images/hero.png)
 
 ### ports
 
